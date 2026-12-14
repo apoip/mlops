@@ -1,0 +1,19 @@
+services:
+  triton:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agnews-triton
+    command:
+      - tritonserver
+      - --model-repository=/models
+      - --disable-auto-complete-config
+    environment:
+      INDEX_PATH: /artifacts/index.faiss
+    volumes:
+      - ./model_repository:/models:ro
+      - ./artifacts:/artifacts:ro
+    ports:
+      - "8000:8000"
+      - "8001:8001"
+      - "8002:8002"
