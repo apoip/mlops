@@ -1,0 +1,92 @@
+[
+  {
+    "query_id": "query-01",
+    "query_text": "Helicopter Crashes in Colombian Drug War, Kills 20",
+    "expected_ids": [
+      0
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "BOGOTA, Colombia - A U.S.-made helicopter on an anti-drugs mission crashed in the Colombian jungle on Thursday, killing all 20 Colombian soldiers aboard, the army said."
+  },
+  {
+    "query_id": "query-02",
+    "query_text": "Williams nets 2 as 'Canes beat Thrashers",
+    "expected_ids": [
+      111
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "Justin Williams thinks the Carolina Hurricanes are beginning to look like defending Stanley Cup champions. Williams scored twice and Rod Brind'Amour had two assists to help Carolina beat the Atlanta Thrashers 4-1 on Saturday night."
+  },
+  {
+    "query_id": "query-03",
+    "query_text": "Steve voted The X Factor winner",
+    "expected_ids": [
+      222
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "Steve Brookstein beats vocal group G4 to win a Â£1m recording contract on ITV's The X Factor."
+  },
+  {
+    "query_id": "query-04",
+    "query_text": "G-8 Approves Aid for Africa, Warns Iran",
+    "expected_ids": [
+      333
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "\"We said that on behalf of the countries of the G-8, that we are aware of our obligations and we would like to fulfill the promises that we entered into and we are going to do that.\" Leaders of the Group of Eight agreed Friday on a $60 billion package to fight AIDS, TB and malaria in Africa and warned Iran over its disputed nuclear program, closing out a summit of the world's richer nations.But a deal could not be reached on the the independence-seeking Serbian province of Kosovo during three days of talks at the Baltic Sea resort of Heiligendamm.About half of the $60 billion was pledged earlier by the U.S., and other nations will contribute the rest, Germany's development minister said. Read more"
+  },
+  {
+    "query_id": "query-05",
+    "query_text": "Bayern Munich arrives in Israel without Iranian player",
+    "expected_ids": [
+      444
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "Bayern Munich arrived in Israel on Tuesday for its Group C Champions League opener against Maccabi Tel Aviv without a key Iranian player who was warned by his native country not to travel to the Jewish state."
+  },
+  {
+    "query_id": "query-06",
+    "query_text": "Looking for personal Google Maps Street View images",
+    "expected_ids": [
+      555
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "Blog: CNET News.com is looking for the best images from Google's new Street View feature illustrating personal elements"
+  },
+  {
+    "query_id": "query-07",
+    "query_text": "CIA to Release More Nazi War Criminal Data",
+    "expected_ids": [
+      666
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "The CIA has agreed to release more information about Nazi war criminals it hired during the Cold War, ending a standoff between the intelligence agency and the group seeking the documents, Sen. Mike DeWine said Sunday."
+  },
+  {
+    "query_id": "query-08",
+    "query_text": "Cade dal secondo piano, grave bimba",
+    "expected_ids": [
+      777
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "Cinese di 9 anni ricoverata al Meyer di Firenze"
+  },
+  {
+    "query_id": "query-09",
+    "query_text": "Iran asks France to oversee enrichment",
+    "expected_ids": [
+      888
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "A top Iranian nuclear official proposed Tuesday that France create a consortium to enrich uranium in Iran, saying that could satisfy international demands for outside oversight of Tehran's nuclear program."
+  },
+  {
+    "query_id": "query-10",
+    "query_text": "Pentagon to delay departure of brigade from Iraq",
+    "expected_ids": [
+      999
+    ],
+    "reason": "The title and expected description belong to the same article pair in the pinned AG News dataset.",
+    "expected_description": "The U.S. military, seeking to maintain its current elevated troop levels in Iraq, intends to delay the upcoming departure of roughly 3,500 soldiers serving in the Ramadi area, defense officials said on Monday."
+  }
+]
